@@ -28,10 +28,11 @@ Here's [a reference for these functions](https://usethis.r-lib.org/reference/ind
 
 - `use_r("file_name")` -- creates an R file
 - `use_test("file_name")` -- creates a test file for "file_name"
-- `use_readme_rmd()` -- creates a `README.rmd` file. This is my default, but I'll sometimes use `use_readme_md()` if I don't need to execute R code when I generate my readme.
+- `use_readme_qmd()` -- creates a `README.rmd` file. This is my default, but I'll sometimes use `use_readme_md()` if I don't need to execute R code when I generate my readme.
 - `use_testthat()` -- sets up testing via [testthat](https://testthat.r-lib.org/)
 - `use_mit_license()` -- adds the MIT license to the project
 - `use_pkgdown` or `use_pkgdown_github_pages()` -- creates a [pkgdown](https://pkgdown.r-lib.org/) docs site.
+- `use_github_actions("check-standard")` -- add `R CMD CHECK` Github Action.
 - `use_package("pkg_name")` -- depend on another package
 - `use_dev_package("pkg_name", remote)` -- depend on a development package
 - `use_git()` -- initializes a git repository for the package
